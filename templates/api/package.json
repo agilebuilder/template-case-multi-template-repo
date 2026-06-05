@@ -1,0 +1,4 @@
+{
+  "name": "<%= kebabCase(serviceName) %>-api",
+  "type": "module"
+}

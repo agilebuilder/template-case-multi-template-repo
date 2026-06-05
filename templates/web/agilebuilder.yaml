@@ -1,0 +1,15 @@
+version: 1
+name: template-case-web
+description: Web template inside a multi-template repository.
+variables:
+  enabled: true
+  filePatterns:
+    mode: all
+    patterns:
+      - "**/*"
+  inquirerQuestions:
+    - name: appTitle
+      type: input
+      message: App title
+      default: Core1 Web App
+hooks: {}
